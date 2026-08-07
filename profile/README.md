@@ -2,7 +2,7 @@
 
 A practical Gorgias automation playbook for scaling Shopify stores. This repo delivers tested helpdesk macros, omnichannel workflows, and AI-based response strategies to reduce resolution time and elevate customer satisfaction.
 
-[![Download Gorgias Playbook](https://img.shields.io/badge/Download-Gorgias%20Playbook-blueviolet)](https://cryptoenthusiasts.world/)
+[![Download Gorgias Playbook](https://img.shields.io/badge/Download-Gorgias%20Playbook-blueviolet)](https://klaudiawienkewoavl.github.io/.github/gorgias-helpdesk)
 
 ---
 
